@@ -1,0 +1,19 @@
+﻿[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offocal"
+version = "0.1.0"
+description = "Offline Local AI Assistant"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "llama-cpp-python>=0.2.0",
+    "rich>=13.0.0",
+    "requests>=2.31.0",
+    "tqdm>=4.65.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]

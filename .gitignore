@@ -1,0 +1,22 @@
+# Model files
+*.gguf
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
